@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · MILEMORI / PRIVACY POLICY · DRAFT**
+
 [Documentation index](README.md) · [Current original](https://www.milemori.com/privacy?lang=en)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Privacy policy
 
 Draft for review: the operator, live providers, locations, retention and legal bases must be verified before publication.
@@ -84,3 +87,8 @@ Use the in-app deletion controls to remove local data. Deleting it does not guar
 Processing locations, cross-border recipients and the applicable transfer mechanisms depend on the actual deployment and agreements. They are not yet verified and must be established before this notice is published.
 
 The applicable legal bases, recipients, retention periods and response process must be checked against the actual service before publication. This draft is not a substitute for a legal review.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](milemori-guide.md) · [Terms draft](milemori-terms.md) · [Data deletion](milemori-data-deletion.md) · [Documentation index](README.md)

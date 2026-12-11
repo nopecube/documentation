@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · PICKMYSTOP / SUPPORT**
+
 [Documentation index](README.md) · [Current original](https://pickmystop.com/support-en)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 Support
 
 # A little help for your next stop.
@@ -140,3 +143,8 @@ Live services have beta limits; searches may stop when capacity or service credi
 Include the app/build number, operating system and the steps that caused the issue. Do not send API keys, payment information or an exact location.
 
 PickMyStop is provided by NOPECUBE LLC.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](pickmystop-guide.md) · [Privacy](pickmystop-privacy.md) · [Terms](pickmystop-terms.md) · [Documentation index](README.md)

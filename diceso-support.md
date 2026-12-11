@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · DICESO / SUPPORT**
+
 [Documentation index](README.md) · [Current original](https://diceso.com/support.html)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [DICESO](https://diceso.com/index.html)
 
 [← Back to site](https://diceso.com/index.html)
@@ -36,3 +39,8 @@ The fastest path is DICESO → Profile → Settings → Account → Delete accou
 ## Response timing
 
 We answer support and privacy requests as soon as possible. Verification for a complex deletion may require information shown inside the app.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Game guide](diceso-guide.md) · [Privacy](diceso-privacy.md) · [Documentation index](README.md)

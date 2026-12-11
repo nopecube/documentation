@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · ECHOKS / PRIVACY POLICY**
+
 [Documentation index](README.md) · [Current original](https://echoks.com/en/privacy)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 PRIVACY
 
 # Privacy Policy
@@ -215,3 +218,8 @@ We retain translation and place-summary results in our application data for 24 h
 Moderation, audio transcription and Responses endpoints have different rules. Sending content requires the separate explicit choice in the app. A provider transfer already started cannot be recalled; removing our app copy does not instantly erase provider records.
 
 [OpenAI data controls](https://developers.openai.com/api/docs/guides/your-data)
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](echoks-guide.md) · [Terms](echoks-terms.md) · [Support](echoks-support.md) · [Documentation index](README.md)

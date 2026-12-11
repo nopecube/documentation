@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · MILEMORI / DATA DELETION**
+
 [Documentation index](README.md) · [Current original](https://www.milemori.com/delete-account?lang=en)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Delete the data on my device
 
 How to remove your local data and understand which copies need separate attention.
@@ -41,3 +44,8 @@ The operator and contact details for requests about earlier records must be conf
 Contact
 
 [Privacy policy](https://www.milemori.com/privacy?lang=en) [Terms of use](https://www.milemori.com/terms?lang=en)
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](milemori-guide.md) · [Privacy draft](milemori-privacy.md) · [Terms draft](milemori-terms.md) · [Documentation index](README.md)

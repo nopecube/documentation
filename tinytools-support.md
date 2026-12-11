@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / SUPPORT**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/tinytools/support/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [The atelier](https://nopecube.com/)
 
 Nopecube Tinytools · Support
@@ -23,3 +26,8 @@ Nopecube Tinytools apps are published by Nopecube LLC. Each tool works without a
 Support email: hello@nopecube.com
 
 Publisher: Nopecube LLC.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Documentation index](README.md)

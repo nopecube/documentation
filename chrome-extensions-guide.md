@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · CHROME EXTENSIONS / PRODUCT GUIDE**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/chrome-extensions/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 ![Marketplace Profit Check: an orange parcel and brass scales representing profit after marketplace costs.](https://nopecube.com/assets/chrome-marketplace-scene.webp)
 ![Business Subscription Control: a blue calendar dial and brass marker representing upcoming renewals.](https://nopecube.com/assets/chrome-subscriptions-scene.webp)Marketplace Profit Check · Business Subscription Control
 
@@ -58,3 +61,8 @@ CURRENT STATUS
 Both Chrome extensions are available free in the Chrome Web Store.
 
 Marketplace Profit Check estimates results from the inputs and locally imported order CSVs you provide. Business Subscription Control keeps a manually maintained renewal list and local reminders. Neither connects to a marketplace, bank or vendor account.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Privacy](chrome-extensions-privacy.md) · [Support](chrome-extensions-support.md) · [Documentation index](README.md)

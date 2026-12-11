@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / PRIVACY AND DATA USE**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/tinytools/privacy/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [The atelier](https://nopecube.com/)
 
 Nopecube Tinytools · Effective 23 November 2026
@@ -49,3 +52,8 @@ Because Nopecube does not receive the app data, Nopecube cannot retrieve or dele
 The Tinytools apps do not include advertising or a Nopecube-operated analytics service. The nine ML Kit apps have the separate Google diagnostics and usage-metrics behavior described above.
 
 For privacy questions, contact hello@nopecube.com. Nopecube LLC may update this notice when app behavior changes. The effective date is 23 November 2026.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Support](tinytools-support.md) · [Documentation index](README.md)

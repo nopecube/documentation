@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · NOPECUBE / APP GUIDE**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/nopecube-app/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [The atelier](https://nopecube.com/)
 
 A small, physical cue · iPhone and Android
@@ -69,3 +72,8 @@ The app gives you a chosen time and a visible way back. It does not track produc
 ## Testing and availability.
 
 The iPhone and Android screens shown here are real pre-release app screens, and the app interface is currently shown in English. Availability and system controls can vary by platform.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Physical cube](nopecube-physical-cube.md) · [Principles](nopecube-principles.md) · [Privacy draft](nopecube-privacy-draft.md) · [Support](nopecube-support.md) · [Documentation index](README.md)

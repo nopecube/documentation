@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / APP GUIDE**
+
 [Documentation index](README.md) · [Tinytools support](tinytools-support.md)
 
 Public usage guide · updated 2026-12-11.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Basket Budget (`basket_budget`)
 
 A local-first Nopecube Tinytools mobile app.
@@ -97,3 +100,8 @@ Compare o total das compras com o orçamento que você definiu.
 1. Defina seu orçamento.
 2. Adicione os preços durante as compras.
 3. Veja quanto ainda resta.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)

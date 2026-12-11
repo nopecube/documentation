@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · NOPECUBE / PHYSICAL CUBE**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/nopecube/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 A physical desk object
 
 # The Last Click.
@@ -121,3 +124,8 @@ The nine-slide deck includes this film, the live OPEN–NOPE demo and the resear
 Talk with Nopecube about the prototype and the proposed creator pilot.
 
 [Contact Nopecube](mailto:hello@nopecube.com)
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [App guide](nopecube-guide.md) · [Principles](nopecube-principles.md) · [Privacy draft](nopecube-privacy-draft.md) · [Support](nopecube-support.md) · [Documentation index](README.md)

@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / APP GUIDE**
+
 [Documentation index](README.md) · [Tinytools support](tinytools-support.md)
 
 Public usage guide · updated 2026-12-11.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Return Day (`return_day`)
 
 A local-first Nopecube Tinytools mobile app.
@@ -97,3 +100,8 @@ Salve o prazo de devolução e receba um lembrete a tempo.
 1. Escolha no calendário a data limite para devolução.
 2. Se quiser, adicione o produto e a data da compra.
 3. Defina um lembrete neste dispositivo.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)

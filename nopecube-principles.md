@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · NOPECUBE / PRINCIPLES**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/principles/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [The atelier](https://nopecube.com/)
 
 NOPECUBE product principles · 1.3 · 30 September 2026
@@ -72,3 +75,8 @@ Private notes stay on the device rather than becoming a history of your choices.
 The product charter began on 24 September 2026. Its 1.2 revision on 29 September clarified the click and feature offers. Revision 1.3 on 30 September aligned the public principles with app 1.2: one NOPE with a return time, no doors, closing bell, receipts or record screen, and an explicit iPhone lock-screen exception. The list of prohibited mechanics did not change.
 
 These principles describe the accepted 1.2 direction. They do not announce a release or turn an exploratory proposal into an available feature.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [App guide](nopecube-guide.md) · [Physical cube](nopecube-physical-cube.md) · [Privacy draft](nopecube-privacy-draft.md) · [Support](nopecube-support.md) · [Documentation index](README.md)

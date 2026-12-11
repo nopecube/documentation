@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · ECHOKS / TERMS OF USE**
+
 [Documentation index](README.md) · [Current original](https://echoks.com/en/terms)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 TERMS
 
 # Terms of Use
@@ -89,3 +92,8 @@ Content flagged as suspected child-abuse material is removed from ordinary autom
 ## Local participation and virtual Charm
 
 Charmecho is optional and limited to ages 18 and over. Free Charm units do not create monetary value, ownership or a permanent earned privilege; they cannot be purchased or redeemed for cash. Location spoofing, multi-account ranking manipulation and privilege abuse are prohibited. Place and Charmecho leadership confer no property rights. Safety hides are temporary and subject to human moderation. AR and floor estimates must not be treated as navigation or physical safety guarantees.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](echoks-guide.md) · [Privacy](echoks-privacy.md) · [Support](echoks-support.md) · [Documentation index](README.md)

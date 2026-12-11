@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · DICESO / PRIVACY POLICY**
+
 [Documentation index](README.md) · [Current original](https://diceso.com/privacy.html)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [DICESO](https://diceso.com/index.html)
 
 [← Back to site](https://diceso.com/index.html)
@@ -60,3 +63,8 @@ For privacy questions or deletion help, email privacy@diceso.com. For gameplay s
 [Firebase privacy policy](https://firebase.google.com/support/privacy)
 · [Expo privacy policy](https://expo.dev/privacy)
 · [OpenAI privacy policy](https://openai.com/policies/privacy-policy/)
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Game guide](diceso-guide.md) · [Support](diceso-support.md) · [Documentation index](README.md)

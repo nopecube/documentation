@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / APP GUIDE**
+
 [Documentation index](README.md) · [Tinytools support](tinytools-support.md)
 
 Public usage guide · updated 2026-12-11.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Hide Before Sharing (`privacy_share`)
 
 A local-first Nopecube Tinytools mobile app.
@@ -97,3 +100,8 @@ Cubra os dados pessoais de uma imagem antes de compartilhá-la.
 1. Escolha uma imagem.
 2. Marque o que deseja ocultar.
 3. Salve ou compartilhe a cópia protegida.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)

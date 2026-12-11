@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · NOPECUBE / SUPPORT**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/support/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [The atelier](https://nopecube.com/)
 
 NOPECUBE · Support
@@ -57,3 +60,8 @@ No. NOPECUBE is not a medical device or a treatment, and the product itself has 
 ## Which languages are supported?
 
 The app includes 13 languages. English is the source; the other twelve, including Turkish, await native-language review. Inclusion is not a claim that a translation has been reviewed. This website is available in English, Simplified Chinese, Hindi, Spanish, Arabic, French, Bengali, Brazilian Portuguese and Turkish. If something reads incorrectly in the app, tell us the language, version and wording without including private content.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [App guide](nopecube-guide.md) · [Physical cube](nopecube-physical-cube.md) · [Principles](nopecube-principles.md) · [Privacy draft](nopecube-privacy-draft.md) · [Documentation index](README.md)

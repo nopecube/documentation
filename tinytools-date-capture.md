@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / APP GUIDE**
+
 [Documentation index](README.md) · [Tinytools support](tinytools-support.md)
 
 Public usage guide · updated 2026-12-11.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Add to Calendar (`date_capture`)
 
 A local-first Nopecube Tinytools mobile app.
@@ -109,3 +112,8 @@ Prepare um evento de uma captura e compartilhe com um app de calendário.
 - **Français:** La capture d’écran et le texte reconnu sont traités sur cet appareil ; Google ML Kit ne les envoie pas. Google ML Kit envoie à Google des mesures de diagnostic et d’utilisation.
 - **বাংলা:** স্ক্রিনশট ও শনাক্ত করা লেখা এই ডিভাইসেই প্রক্রিয়াকৃত হয়; Google ML Kit এগুলো পাঠায় না। তবে Google ML Kit ত্রুটি নির্ণয় ও ব্যবহারসংক্রান্ত মেট্রিক Google-এ পাঠায়।
 - **Português (Brasil):** A captura de tela e o texto reconhecido são processados neste dispositivo; o Google ML Kit não os envia. O Google ML Kit envia métricas de diagnóstico e uso ao Google.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)

@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · CHROME EXTENSIONS / PRIVACY AND LOCAL DATA**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/chrome-extensions/privacy/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [The atelier](https://nopecube.com/)
 
 Nopecube Chrome Extensions · Effective 29 November 2026
@@ -33,3 +36,8 @@ Records, settings, reminders and saved capture details are kept in Chrome's loca
 The free launch versions do not create an installation ID or send business records, captured page data, CSV contents, usage analytics or crash reports to Nopecube. There is no Nopecube account, license, checkout or subscription service in these versions. Network requests happen only when you choose to open an external page or link, such as a billing or management URL you entered; the destination's own privacy practices then apply.
 
 The nopecube.com website has separate hosting practices. For questions about this notice, contact hello@nopecube.com. Nopecube LLC updates this notice when product behavior changes.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](chrome-extensions-guide.md) · [Support](chrome-extensions-support.md) · [Documentation index](README.md)

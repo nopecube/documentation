@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / APP GUIDE**
+
 [Documentation index](README.md) · [Tinytools support](tinytools-support.md)
 
 Public usage guide · updated 2026-12-11.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Subscription Renewal (`subscription_alarm`)
 
 A local-first Nopecube Tinytools mobile app.
@@ -97,3 +100,8 @@ Salve a data e o valor da renovação e receba um lembrete antes.
 1. Informe o valor e a próxima data de renovação.
 2. Se quiser, adicione o nome e o intervalo de cobrança.
 3. Defina um lembrete neste dispositivo.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)

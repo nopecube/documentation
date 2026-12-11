@@ -6,273 +6,273 @@
       "source_url": "https://nopecube.com/nopecube-app/",
       "captured": "2026-12-11",
       "source_sha256": "1c6af8e94fd3243afc7359f4617d84ebbba371f1ee0d252a5c0cba1c2c9d13e0",
-      "document_sha256": "742807e54a240c1330f6e704663170667cc00d11d12dafc0ac600e6cc2e0c603"
+      "document_sha256": "2fc3c2be8110a5b31f73cc261476de8a8a9c9e4f097372197788d71926e9422d"
     },
     {
       "file": "nopecube-physical-cube.md",
       "source_url": "https://nopecube.com/projects/nopecube/",
       "captured": "2026-12-11",
       "source_sha256": "287c884b101ec27a1cbec7a8e174b44d165f2c2c356c62526bdc47fe3fc74baf",
-      "document_sha256": "c9d6acf7e88606fb6b56670f414c85688161cda32dc5614df9e7cf873e270d9e"
+      "document_sha256": "0641fbd179ed5b9bf7d4bd248d7a6230634e06043c365fa710eaf8aa6417a974"
     },
     {
       "file": "nopecube-principles.md",
       "source_url": "https://nopecube.com/principles/",
       "captured": "2026-12-11",
       "source_sha256": "ce2a80bc665a391951c80c13794535968020479b56085285765868dec6aaa247",
-      "document_sha256": "e16e9a6633f328cdf893a4df3c1e6bdef36aa3b9cf692aedab7d32eb11f9f375"
+      "document_sha256": "7b1ee718293177c3974180abc872e8efbad9ec09f15732f75434b5ebf4ab7573"
     },
     {
       "file": "nopecube-privacy-draft.md",
       "source_url": "https://nopecube.com/privacy/",
       "captured": "2026-12-11",
       "source_sha256": "6ad0c4115cdcabf553b3ea2304c462c71cb4482f0d366dfe60b44eb089a46794",
-      "document_sha256": "9b95cd4304d265941595f9fcf05eb0ffa660405b2ee741c86bfbbcb5b3d0e06f"
+      "document_sha256": "05bd333fd3d493773e64224fd12f18a693e57429c850d20d2c82e7ad88d53f7d"
     },
     {
       "file": "nopecube-support.md",
       "source_url": "https://nopecube.com/support/",
       "captured": "2026-12-11",
       "source_sha256": "680223d5e27befea51bcb0509bf0b5aa4690418673e857111c80a0dc10755cb5",
-      "document_sha256": "cbb26604c118f448688b63bcca930792295d70fa2b702aaa922d44875c6dd8cd"
+      "document_sha256": "312d16ffe667182112022e9a0e2c60fb4a7efd988aa872a1434406b3713b3bba"
     },
     {
       "file": "diceso-guide.md",
       "source_url": "https://nopecube.com/projects/diceso/",
       "captured": "2026-12-11",
       "source_sha256": "84e2d564d1871d24ed38315d7504e286347be1f2296afbfd83cba101f4fbf0f6",
-      "document_sha256": "0de266c1d232e8051c992f8993e48b9f368a9b2ec7efaa17ed6e2fb1cb635ba3"
+      "document_sha256": "542076ad726656143b442e2dd761973a990f81f6b8cc977f97e2b82a69ced5a4"
     },
     {
       "file": "diceso-privacy.md",
       "source_url": "https://diceso.com/privacy.html",
       "captured": "2026-12-11",
       "source_sha256": "68e49729d772dc5f5b00236f73655e5f628f76b080bfa0ecdc63a34a936120a7",
-      "document_sha256": "ee059fdc9ea3957c28e3d05b2ee79434a76838a8c787289fefae1fe7fb4b3f21"
+      "document_sha256": "b35d49f369238c5411de53c80443fad42cfd5457fb06e31b4126756faedfc4dc"
     },
     {
       "file": "diceso-support.md",
       "source_url": "https://diceso.com/support.html",
       "captured": "2026-12-11",
       "source_sha256": "b75afe20725acdfcc330c2337549b2b8c90d77d216a8544ba9ea8d21707efaa0",
-      "document_sha256": "7f915befe40d71cf8ed95cb4314733fac10bdfdda1490971c6407ffccb3a26cb"
+      "document_sha256": "a53f8574dd31397a6b2181f6eda126a7c795133de4fb1e70cf845ffa68d575cb"
     },
     {
       "file": "milemori-guide.md",
       "source_url": "https://nopecube.com/projects/milemori/",
       "captured": "2026-12-11",
       "source_sha256": "8bd956f80619acfc5f5d9b6f3b8718520a2252a12b610fca0886ddfa8447d2c1",
-      "document_sha256": "7ca52734e9c58152b5900ecc5fe5be37b57031ba707d6b1f252b77deda632d63"
+      "document_sha256": "3b094aba11de1949b907019c80e8305ffb1d0ec6955b6eaa7b8cc0ad463459c1"
     },
     {
       "file": "milemori-privacy.md",
       "source_url": "https://www.milemori.com/privacy?lang=en",
       "captured": "2026-12-11",
       "source_sha256": "20530615ec40c2a1e8c219d2d3363b0ea850f5df4c6916426fa6297d22a81a3e",
-      "document_sha256": "87a57c5e9c09513897fc3579a22b64354d29db55660decd2cb42156e98eb0602"
+      "document_sha256": "3b6517aa3522efd58285d0d0591ce9c02bbd5a063ce763f6a44b61841084fefa"
     },
     {
       "file": "milemori-terms.md",
       "source_url": "https://www.milemori.com/terms?lang=en",
       "captured": "2026-12-11",
       "source_sha256": "24a5613e8b82109a012f08561b449560eaccae290b1256e2b957523acec76e50",
-      "document_sha256": "1e7dc1726b8a21748f963747d4cfac830f37a8a793a50333291a904faec1012a"
+      "document_sha256": "2c9704daacd13bf8809c3d3401979d5c15cd7a04107bf44bcb80f7636dc112e4"
     },
     {
       "file": "milemori-data-deletion.md",
       "source_url": "https://www.milemori.com/delete-account?lang=en",
       "captured": "2026-12-11",
       "source_sha256": "09d31a8301cb0fd156320a20af155403cb7a073fb4f856c3bef2bbbcf11dee3b",
-      "document_sha256": "82426ead5654b24a2f297168f47539f1e1142159af6793c6e7a1ea01cb06e207"
+      "document_sha256": "db70f10b4bdab1156f655fe768d7f461c1f702051e98b3cd5e052d8b75a0b386"
     },
     {
       "file": "echoks-guide.md",
       "source_url": "https://nopecube.com/projects/echoks/",
       "captured": "2026-12-11",
       "source_sha256": "d61c136b45634c3d97d6243049657de2c6ed82229ead8decb9bb3156c6e0e229",
-      "document_sha256": "d1b72bf8d0a81c69f94492dd834f79479fade6aca04efcbd222f56393384bb90"
+      "document_sha256": "1cd0af2a56071706649ce24c87ad15d6160b37725520387f742b954f3d436301"
     },
     {
       "file": "echoks-privacy.md",
       "source_url": "https://echoks.com/en/privacy",
       "captured": "2026-12-11",
       "source_sha256": "7a3fb580be288fed239f5d5bfdaa47165353fc103b0e11bbd1a7ef3e9e3fe32f",
-      "document_sha256": "dac25be55fa27ff6d48a01a3f71aaf87db139428300f9f99004e38ba35272391"
+      "document_sha256": "46ffacaaabaded533370a8160d0ea4a8886ef1ddecc58a9ebc2b7dc818dcbcfc"
     },
     {
       "file": "echoks-terms.md",
       "source_url": "https://echoks.com/en/terms",
       "captured": "2026-12-11",
       "source_sha256": "4f7e7b8050f8d1dd44ab99723a76bbeb4328d7e10cd6b82001ebd246d17fbf08",
-      "document_sha256": "83ff09aa1f4d17c7ea998cab5173946c8e21973757b4583896adb707e57a6d53"
+      "document_sha256": "91197955d54eba12e277023e1e64af817c23c3c70276ee43117df535057fe18a"
     },
     {
       "file": "echoks-support.md",
       "source_url": "https://echoks.com/en/support",
       "captured": "2026-12-11",
       "source_sha256": "5d903f8e543c1e3c64dd63b928bd066e62a96ff897ef40c5b794a184fe3271d3",
-      "document_sha256": "069ac2a9642a26208b2e0d4b58c7bbd17f5e58170046da8ae2fefe9a29e9a4fd"
+      "document_sha256": "b68b9a03d73a23db5c8e7c7202eb35029fea4f56a85970b09308a208852230f4"
     },
     {
       "file": "pickmystop-guide.md",
       "source_url": "https://nopecube.com/projects/pickmystop/",
       "captured": "2026-12-11",
       "source_sha256": "be650746f0a72a758ceb341ae510a36d30c4876a9084c077e0f8c35148c3d354",
-      "document_sha256": "774f8d5a7d30c8ba2cd10ee1b9d4b6207a143eb24de3bb4842403dc11bc97149"
+      "document_sha256": "17cfbc28e2e114227c15e7e2dddc7b975d6ed0ad34ab3222054931e257a4306a"
     },
     {
       "file": "pickmystop-privacy.md",
       "source_url": "https://pickmystop.com/privacy-en",
       "captured": "2026-12-11",
       "source_sha256": "dcf00d2f5d6e03f49dfc827f1e6d833ed35ee412e796a0f6437cc015f0e6b358",
-      "document_sha256": "d9f0ee0eb32b2f29af6e0f9c8fe93e90a3bbec1ad3293fd8bb708904978d70b2"
+      "document_sha256": "892548583c7ea029bf4a8f9a4a72e67270a10843b3b053371025c4929598ac67"
     },
     {
       "file": "pickmystop-terms.md",
       "source_url": "https://pickmystop.com/terms-en",
       "captured": "2026-12-11",
       "source_sha256": "0cc2da665e17a1321924ab853e56e5f3149e4d63a5819dc16f2cecf96d7f390b",
-      "document_sha256": "0935260a258cd19f109471a25e4c7764431316e602e29a6e320da7232412c0ef"
+      "document_sha256": "2de7d15c9839d6f8160238f26d0c4a6cc2e9bcd4d5467ddf2aa424ac1d08a721"
     },
     {
       "file": "pickmystop-support.md",
       "source_url": "https://pickmystop.com/support-en",
       "captured": "2026-12-11",
       "source_sha256": "2d3908dc949d80581696bea74b88ff839132716c532225d8b5038bf4551c4781",
-      "document_sha256": "2475913eeca887879ddf08ba6535d1bfd7cd5b8bcee6fb9f8371831aef961e1c"
+      "document_sha256": "2c724823a6f2f6e50a8a851756560f02851cc1b33bc4f6a4698560945e8f610b"
     },
     {
       "file": "chrome-extensions-guide.md",
       "source_url": "https://nopecube.com/projects/chrome-extensions/",
       "captured": "2026-12-11",
       "source_sha256": "11dfce2509199a77a660799021404b142be327dda18d687d747974340451f085",
-      "document_sha256": "1202799261e56f273766ec495a41de6e40dac8b8c823f744c7eceb0442ab0f81"
+      "document_sha256": "781b935a7c188a6bdea6291d4dd2c20cfd54ad68d9ba9be53a72ff7d8d5fc84b"
     },
     {
       "file": "chrome-extensions-privacy.md",
       "source_url": "https://nopecube.com/projects/chrome-extensions/privacy/",
       "captured": "2026-12-11",
       "source_sha256": "76be438909ff54cbfd5bedeca9a8306e2eedb3c728c80e337577c75224c14284",
-      "document_sha256": "e8a9b6b1fc1d8ec7ebb46b17a412672267a6febfcbd8eb2209afba70234a9b63"
+      "document_sha256": "731e241779a8261086a734c683ad92a087e544b030705901602ef1123596c187"
     },
     {
       "file": "chrome-extensions-support.md",
       "source_url": "https://nopecube.com/projects/chrome-extensions/support/",
       "captured": "2026-12-11",
       "source_sha256": "e99ec45bcbb8f6cf133cdaa31d01f10403132d0a8fb2cd5d87113e2de461de1c",
-      "document_sha256": "f6dcead17e6aa2ce9dd4e60fa920ae6cf20ca7ce877cb48bbc4ca6ebc9b9d3ec"
+      "document_sha256": "7975e0ca0c5756e1acfbfe825abdf2763731091d54ad2475617ebc3d23c7344d"
     },
     {
       "file": "tinytools-guide.md",
       "source_url": "https://nopecube.com/projects/tinytools/",
       "captured": "2026-12-11",
       "source_sha256": "b6732d63cad16318958b21f05abde8cfee80b4529b0d4d17e5846e9adccabc4f",
-      "document_sha256": "f2f40784fa82fc8e9b757a946d93a216b936955b9db235adafda9539d8b64162"
+      "document_sha256": "e798c9771e79473dd29386c44de8c58dea157ab9b9ef4e7b1b87d446469c0ee4"
     },
     {
       "file": "tinytools-privacy.md",
       "source_url": "https://nopecube.com/projects/tinytools/privacy/",
       "captured": "2026-12-11",
       "source_sha256": "a76a0d62727f8ca2fe53dca5797ee9e48aa170908273a005b794a79e4b73958e",
-      "document_sha256": "f98d8acb4c40bc80dc10c0c661657a968534e5e07bc9f284517f5d3930f47056"
+      "document_sha256": "891e02a5b11a320ad8395e85b3c8220eeb618fa48960423a823635e40702271c"
     },
     {
       "file": "tinytools-support.md",
       "source_url": "https://nopecube.com/projects/tinytools/support/",
       "captured": "2026-12-11",
       "source_sha256": "2205d311932f8cf7d9ec7185ff4b6403d0716758cf524f8ca87c845965046f1e",
-      "document_sha256": "3bdbe43821c08dc51fa63625492ff7c8d5568820deb8bc885762f3233e24ff99"
+      "document_sha256": "2fd5f14e2b258e9a4d9c7699fb935592b0b48be203cddb258cbf733e26f0b2a3"
     },
     {
       "file": "tinytools-receipt-split.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "b2ea2007f4ca9ecb9f7a483bb1d57b74e138f1dc9f82c6d374c4f8cea5c300e7",
-      "document_sha256": "7e2ce187fd9ea276e6dad5c542d08a05490b70877fc65c0dd4df540a8de0f19e"
+      "document_sha256": "be0dd9923cef0751b392a8362993147bac1d6bfaa0661a95ede2034f4c9e1f94"
     },
     {
       "file": "tinytools-basket-budget.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "8675b11b203f618c95c2997e22ee715383c7536fb67205deaa8940d49b3095cf",
-      "document_sha256": "ea752997b25e77752c83fc4573fd0fc2ad095f9167831ceb1d6628f703deb302"
+      "document_sha256": "f8aa280b4a533c01dc09da6c63fedb06b7ca4224cd356593a841b780d31238c9"
     },
     {
       "file": "tinytools-return-day.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "adad818a9cdad768b6160d902cc32b044617da03f388c83883c3dec9056606e4",
-      "document_sha256": "a07687f2b810c07e04befad0a4a931de7ba45ed5bf262a183fceef676cf93b87"
+      "document_sha256": "be56fd7a767a6328d5e8ccd53fbc6b69a1dccf3dc0e1499c87eacb3e235805df"
     },
     {
       "file": "tinytools-subscription-alarm.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "7212d6f816778bf4f00f085b0d3b978aa599b9947fb1c80bb6b20ff394dce341",
-      "document_sha256": "cb5f1d6455ea7a470d1baccfab554a2cfb04e35786eafa5e76b2693c0775dcd2"
+      "document_sha256": "bc95b56a97c28f014e7babfcb687dd518219a76f52f73532a88fe4fd1bc1fe3d"
     },
     {
       "file": "tinytools-price-history.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "a8762ec4a33a1671c9b0c6ef2864c2f60bf26b9d8f95324ee95c0cdd0b10d4a9",
-      "document_sha256": "fb6482308b4cea35766acc7f34dad3ae86f13a7a17277081220ff24f99bfdbae"
+      "document_sha256": "af7d80ec301e90830f2fd72179179d1dc78811a23f302db83cb381224ef2246b"
     },
     {
       "file": "tinytools-date-capture.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "94a00748329a7020f22c3a2663b022464f9c487405c41c991b268fa576dc1e9e",
-      "document_sha256": "656732da214d97812a1c0066a382e7b1ecbd8ff8de90168395390ca3e9d97aba"
+      "document_sha256": "eb87025c57ae2a65765b2789982a798192a485b14df5fd483732036b9176d9a5"
     },
     {
       "file": "tinytools-privacy-share.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "f5fc622159ffa70c3e1840a4373148cfc1a9a40015f5bb4c078199a2060dcc90",
-      "document_sha256": "2b0639aa5143332544b1cc4e8da043ca7b42619b044ea597416c4131999ee2f9"
+      "document_sha256": "acb512a66cf49811773b3ad6e201e6a5691a344b5e0ed4a4962f6cfb0e4e1898"
     },
     {
       "file": "tinytools-best-photo.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "e9fd11f176f902e2d9eb3db67feafa474d1f58885c35edef00b587287edd6e67",
-      "document_sha256": "3d5bec6a41d0e69ac3d4b7cc49b9bfcbeb19f3fcb0bb483589ee07d7eb128753"
+      "document_sha256": "870e0646e1b72548a8f4edb94839e4370565b9ba19b9d8d428f2bbd2473e9783"
     },
     {
       "file": "tinytools-leave-time.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "ecffa787f2535c681f28ee6ff90b58e4f4da21c29ecd450fbd10674bba65ebc7",
-      "document_sha256": "53fb7c970f1728070a951d976368eca7fe46e12b1a80de83acd22ef641e0080c"
+      "document_sha256": "d9905b4e29bd9af453a62d8fa0d5edc6f734974cde805f825c9514e877a20242"
     },
     {
       "file": "tinytools-laundry-label.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "4c487f91c7a29d09aa5e41ce67cc71cfccfb973a9d401183011bc107c13796eb",
-      "document_sha256": "9d8973abe1b488b3fec430f55cb1c09605db14b9ad4ed7f279bf551b7837e6c2"
+      "document_sha256": "9f4e1b06924038fbd71acbfc4ea766b4e3c6f9bdee53620bf792f5b3fc547e70"
     },
     {
       "file": "tinytools-text-diff.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "1541b7bc1951aae35cbd717bca9c66aae69ace86693c6e92fa66ddd6270d9645",
-      "document_sha256": "054c074574e7bfb0a834c2ed5c86c634ff00ad1d4cfd1f80767c16e18a2f875f"
+      "document_sha256": "d7448006bd288a62ebad25bf730f12582dcb3327c0aa9e101484bc42293bcf74"
     },
     {
       "file": "tinytools-clean-link.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "2f24c979e978944a70786ee2b12b5766822ccad62e72dacfed94dca2840ce8a0",
-      "document_sha256": "9d1bd91eace7a827b7ec886b836ae98f8997ac96dde6e6d71543aaefeb7df945"
+      "document_sha256": "612dffef4c49b41fc71e95ae964273f230843f44696f41a7c196a0b3ebbb2313"
     },
     {
       "file": "tinytools-wifi-card.md",
       "source": "Master product usage guide maintained under ufodia",
       "captured": "2026-12-11",
       "source_sha256": "a8a00acd3982953e10c7d43970a52ecff63240c795ad3c86395751fcd671a388",
-      "document_sha256": "c85efb61e70a2a4e2934fc008552482fd04cece69550791d635b1eea777e1013"
+      "document_sha256": "ac06afa3da9d65ed5a7dda868601f6cb5fb80b56edb3a5563f27b4ead244f143"
     }
   ]
 }

@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / APP GUIDE**
+
 [Documentation index](README.md) · [Tinytools support](tinytools-support.md)
 
 Public usage guide · updated 2026-12-11.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Even Bill Split (`receipt_split`)
 
 A local-first Nopecube Tinytools mobile app.
@@ -97,3 +100,8 @@ Leia o total pela foto do recibo ou digite e veja quanto cabe a cada pessoa.
 1. Escolha uma foto do recibo ou digite o total.
 2. Informe quantas pessoas vão dividir.
 3. Confira o valor e veja a parte de cada pessoa.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)

@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · ECHOKS / PRODUCT GUIDE**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/echoks/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 ![Editorial visualization: a translucent glass memory dome above an abstract midnight-blue map with one location point.](https://nopecube.com/assets/artwork/atelier-echoks-1200.webp)Editorial visualization
 
 [All work](https://nopecube.com/#work)
@@ -58,3 +61,8 @@ Frames from the concept animation on echoks.com. Not device footage, and not a g
 - Promise a notification every time you arrive.
 
 ## Details
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Privacy](echoks-privacy.md) · [Terms](echoks-terms.md) · [Support](echoks-support.md) · [Documentation index](README.md)

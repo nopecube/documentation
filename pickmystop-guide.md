@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · PICKMYSTOP / PRODUCT GUIDE**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/pickmystop/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 ![Editorial concept artwork of an orange location marker over a sculpted cobalt map with a highlighted route. It is not a live map or app screenshot.](https://nopecube.com/assets/pickmystop-scene-v2.webp)Concept artwork · Not a live map or screenshot
 
 [All work](https://nopecube.com/#work)
@@ -50,3 +53,8 @@ Concept artwork, not a live map or app screenshot.
 - Offer CarPlay or a publicly released App Store or Google Play app today.
 
 ## Details
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Privacy](pickmystop-privacy.md) · [Terms](pickmystop-terms.md) · [Support](pickmystop-support.md) · [Documentation index](README.md)

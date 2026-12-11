@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / APP GUIDE**
+
 [Documentation index](README.md) · [Tinytools support](tinytools-support.md)
 
 Public usage guide · updated 2026-12-11.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Wi-Fi Card (`wifi_card`)
 
 A local-first Nopecube Tinytools mobile app.
@@ -97,3 +100,8 @@ Transforme os dados da rede Wi-Fi em um código QR escaneável.
 1. Informe o nome da rede.
 2. Informe a senha do Wi-Fi.
 3. Salve ou compartilhe o cartão QR.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)

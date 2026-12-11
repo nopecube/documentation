@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · PICKMYSTOP / TERMS OF USE**
+
 [Documentation index](README.md) · [Current original](https://pickmystop.com/terms-en)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 Terms of use
 
 # Before your next stop.
@@ -53,3 +56,8 @@ Search may pause because of provider quotas, service limits or network access. A
 ## Beta scope
 
 The iPhone TestFlight beta is available to its invite-only test group. This is not a public App Store release or proof that every physical iPhone, CarPlay and Apple test-purchase flow has been verified. Android remains in development, with no Google Play release.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](pickmystop-guide.md) · [Privacy](pickmystop-privacy.md) · [Support](pickmystop-support.md) · [Documentation index](README.md)

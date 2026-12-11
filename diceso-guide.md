@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · DICESO / GAME GUIDE**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/diceso/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 ![Editorial visualization: two ivory dice showing five and two in a walnut tray lined with forest green felt.](https://nopecube.com/assets/artwork/atelier-diceso-1200.webp)Editorial visualization
 
 [All work](https://nopecube.com/#work)
@@ -67,3 +70,8 @@ iPhone screenshots of the current release, in English.
 - Present community-reported boards as verified.
 
 ## Details
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Privacy](diceso-privacy.md) · [Support](diceso-support.md) · [Documentation index](README.md)

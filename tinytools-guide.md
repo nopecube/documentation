@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / COLLECTION GUIDE**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/tinytools/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [All work](https://nopecube.com/#work)
 
 # Tinytools
@@ -119,3 +122,8 @@ Nopecube developer profiles:[App Store](https://apps.apple.com/us/developer/nope
   Scan a Wi-Fi QR code from the camera or a photo to fill network details, or enter them yourself and create a join card. Review before sharing.
 
   App Store: Prepare for submission [Google Play](https://play.google.com/store/apps/details?id=com.nopecube.tinytools.wifi_card)
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)

@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · ECHOKS / SUPPORT**
+
 [Documentation index](README.md) · [Current original](https://echoks.com/en/support)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 SUPPORT
 
 # Help and support
@@ -51,3 +54,8 @@ When optional automated screening is enabled, you may request one human review i
 ## Privacy and account deletion
 
 Send data access or correction requests by email. You can delete your account in app settings or, if you cannot sign in, use the email route on our [account deletion page](https://echoks.com/en/delete-account) . See our [Privacy Policy](https://echoks.com/en/privacy) for data handling details.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](echoks-guide.md) · [Privacy](echoks-privacy.md) · [Terms](echoks-terms.md) · [Documentation index](README.md)

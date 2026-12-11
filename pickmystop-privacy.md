@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · PICKMYSTOP / PRIVACY POLICY**
+
 [Documentation index](README.md) · [Current original](https://pickmystop.com/privacy-en)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 Privacy
 
 # Your journey. Your information.
@@ -96,3 +99,8 @@ This static website explains PickMyStop and provides support and privacy informa
 This notice covers Discover and Rated places on phones, CarPlay search and the iOS Premium subscription. It is not proof of physical-device acceptance or store approval. It will be updated if providers or data processing change.
 
 Current public notices: [privacy policy](https://pickmystop.com/privacy-en.html) and [terms of use](https://pickmystop.com/terms-en.html) . See [Support](https://pickmystop.com/support-en.html) for usage and permission steps.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](pickmystop-guide.md) · [Terms](pickmystop-terms.md) · [Support](pickmystop-support.md) · [Documentation index](README.md)

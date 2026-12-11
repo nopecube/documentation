@@ -4,17 +4,17 @@ Product guides, privacy information, and support resources from **Nopecube LLC**
 
 **[Explore Nopecube](https://nopecube.com/)** · **[GitHub profile](https://github.com/nopecube)** · **[Contact](mailto:hello@nopecube.com)**
 
-## Find your product
+## Product library
 
-| Product | Start here | Privacy and terms | Help |
-| :--- | :--- | :--- | :--- |
-| **NOPECUBE** | [App guide](nopecube-guide.md) · [Physical cube](nopecube-physical-cube.md) · [Principles](nopecube-principles.md) | [Privacy draft](nopecube-privacy-draft.md) | [Support](nopecube-support.md) |
-| **DICESO** | [Game guide](diceso-guide.md) | [Privacy](diceso-privacy.md) | [Support](diceso-support.md) |
-| **MileMori** | [Product guide](milemori-guide.md) | [Privacy draft](milemori-privacy.md) · [Terms draft](milemori-terms.md) | [Delete local data](milemori-data-deletion.md) · [Email](mailto:hello@milemori.com) |
-| **echOKs** | [Product guide](echoks-guide.md) | [Privacy](echoks-privacy.md) · [Terms](echoks-terms.md) | [Support](echoks-support.md) |
-| **PickMyStop** | [Product guide](pickmystop-guide.md) | [Privacy](pickmystop-privacy.md) · [Terms](pickmystop-terms.md) | [Support](pickmystop-support.md) |
-| **Tinytools** | [Collection guide](tinytools-guide.md) · [Individual apps below](#tinytools-app-guides) | [Privacy and data use](tinytools-privacy.md) | [Support](tinytools-support.md) |
-| **Chrome extensions** | [Marketplace Profit Check and Business Subscription Control](chrome-extensions-guide.md) | [Privacy and local data use](chrome-extensions-privacy.md) | [Support](chrome-extensions-support.md) |
+| Product | Guides · policies · help |
+| :--- | :--- |
+| **NOPECUBE** | [App guide](nopecube-guide.md) · [Physical cube](nopecube-physical-cube.md) · [Principles](nopecube-principles.md) · [Privacy draft](nopecube-privacy-draft.md) · [Support](nopecube-support.md) |
+| **DICESO** | [Game guide](diceso-guide.md) · [Privacy](diceso-privacy.md) · [Support](diceso-support.md) |
+| **MileMori** | [Product guide](milemori-guide.md) · [Privacy draft](milemori-privacy.md) · [Terms draft](milemori-terms.md) · [Delete local data](milemori-data-deletion.md) |
+| **echOKs** | [Product guide](echoks-guide.md) · [Privacy](echoks-privacy.md) · [Terms](echoks-terms.md) · [Support](echoks-support.md) |
+| **PickMyStop** | [Product guide](pickmystop-guide.md) · [Privacy](pickmystop-privacy.md) · [Terms](pickmystop-terms.md) · [Support](pickmystop-support.md) |
+| **Tinytools** | [Collection guide](tinytools-guide.md) · [13 app guides](#tinytools-app-guides) · [Privacy and data use](tinytools-privacy.md) · [Support](tinytools-support.md) |
+| **Chrome extensions** | [Product guide](chrome-extensions-guide.md) · [Privacy and local data use](chrome-extensions-privacy.md) · [Support](chrome-extensions-support.md) |
 
 Guides preserve the published sources' distinction between released products, invited tests, and concepts. A privacy or terms document labelled **draft** remains a draft here.
 

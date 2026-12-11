@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · MILEMORI / TERMS · DRAFT**
+
 [Documentation index](README.md) · [Current original](https://www.milemori.com/terms?lang=en)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # Terms of use
 
 Draft terms for review: the operator and applicable legal terms must be confirmed before publication.
@@ -55,3 +58,8 @@ MileMori is designed to be blame-free and supportive, with gentle mode and grief
 The operator, contact details and applicable terms require legal review and confirmation before publication.
 
 Contact
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Product guide](milemori-guide.md) · [Privacy draft](milemori-privacy.md) · [Data deletion](milemori-data-deletion.md) · [Documentation index](README.md)

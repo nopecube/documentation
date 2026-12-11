@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · MILEMORI / PRODUCT GUIDE**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/projects/milemori/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 ![Editorial visualization: a fine gold thread traces a representative life road between two brass pins on an unlabelled folded paper map.](https://nopecube.com/assets/artwork/atelier-milemori-1200.webp)Editorial visualization
 
 [All work](https://nopecube.com/#work)
@@ -50,3 +53,8 @@ On Google Play and on the web at milemori.com. App Store release in preparation.
 - Send day notes, memories or health data to your watch.
 
 ## Details
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Privacy draft](milemori-privacy.md) · [Terms draft](milemori-terms.md) · [Data deletion](milemori-data-deletion.md) · [Documentation index](README.md)

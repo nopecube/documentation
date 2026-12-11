@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / APP GUIDE**
+
 [Documentation index](README.md) · [Tinytools support](tinytools-support.md)
 
 Public usage guide · updated 2026-12-11.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # My Price Notes (`price_history`)
 
 A local-first Nopecube Tinytools mobile app.
@@ -97,3 +100,8 @@ Salve preços de produtos e compare um preço novo com o último preço salvo pa
 1. Adicione o nome do produto.
 2. Digite um preço novo; para vários preços, use uma linha para cada um.
 3. Compare o novo preço com o último salvo para este produto.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)

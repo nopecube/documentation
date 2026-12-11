@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · NOPECUBE / PRIVACY DRAFT**
+
 [Documentation index](README.md) · [Current original](https://nopecube.com/privacy/)
 
 Published website copy captured **2026-12-11**. Product status and policy dates below are preserved from the original; this copy does not announce a release or change the policy.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 [The atelier](https://nopecube.com/)
 
 1.2 privacy draft · source dated 30 September 2026
@@ -123,3 +126,8 @@ NOPECUBE is designed for adults and is not directed at children. Text entered in
 If you email hello@nopecube.com, the documented policy is to use your address and message to answer you, not add you to a list, and delete the conversation when resolved or when you ask. Please do not send private notes or held requests. Mailbox and delivery checks, the publisher’s legal review and all build-specific statements must be completed before this 1.2 draft becomes a final release policy.
 
 A final policy will be updated before a data-handling change is released. New data leaving a device or a new permission must also be disclosed in the release notes that introduce it.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [App guide](nopecube-guide.md) · [Physical cube](nopecube-physical-cube.md) · [Principles](nopecube-principles.md) · [Support](nopecube-support.md) · [Documentation index](README.md)

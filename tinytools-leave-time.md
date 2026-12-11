@@ -1,9 +1,12 @@
+**NOPECUBE DOCUMENTATION · TINYTOOLS / APP GUIDE**
+
 [Documentation index](README.md) · [Tinytools support](tinytools-support.md)
 
 Public usage guide · updated 2026-12-11.
 
 ---
 
+<!-- NOPECUBE:SOURCE:BEGIN -->
 # When to Leave (`leave_time`)
 
 A local-first Nopecube Tinytools mobile app.
@@ -97,3 +100,8 @@ Calcule o horário de saída com base na chegada, no trajeto e no preparo.
 1. Escolha o horário de chegada.
 2. Informe o tempo de viagem; preparação e margem são opcionais.
 3. Veja o horário limite para sair.
+<!-- NOPECUBE:SOURCE:END -->
+
+---
+
+**Related:** [Collection guide](tinytools-guide.md) · [All 13 app guides](README.md#tinytools-app-guides) · [Privacy](tinytools-privacy.md) · [Support](tinytools-support.md) · [Documentation index](README.md)
