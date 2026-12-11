@@ -16,7 +16,7 @@ Product guides, privacy information, and support resources from **Nopecube LLC**
 | **Tinytools** | [Collection guide](tinytools-guide.md) · [13 app guides](#tinytools-app-guides) · [Privacy and data use](tinytools-privacy.md) · [Support](tinytools-support.md) |
 | **Chrome extensions** | [Product guide](chrome-extensions-guide.md) · [Privacy and local data use](chrome-extensions-privacy.md) · [Support](chrome-extensions-support.md) |
 
-Guides preserve the published sources' distinction between released products, invited tests, and concepts. A privacy or terms document labelled **draft** remains a draft here.
+Guides preserve the published sources' distinction between released products, invited tests, and concepts. A privacy or terms document labeled **draft** remains a draft here.
 
 ## Tinytools app guides
 
