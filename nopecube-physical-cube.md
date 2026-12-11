@@ -13,6 +13,7 @@ Pause now. Return by choice.
 When a task can wait, write down your next step and slide the gold N to NOPE. Return to OPEN when you’re ready to continue.
 
 [Try the mechanism](https://nopecube.com/projects/nopecube/#demo) [Watch the 15-second film](https://nopecube.com/projects/nopecube/#film)[NOPECUBE app for iPhone and Android](https://nopecube.com/nopecube-app/) [Get the presentation materials](https://nopecube.com/projects/nopecube/#materials)
+![Graphite NOPECUBE in the NOPE position, with the gold N seated at the left end of its U-shaped track](https://nopecube.com/testermester/media/hero-nope.webp)
 
 NOPE position Metal finish concept
 
@@ -31,6 +32,7 @@ The timeline is still open. The editor writes down the first edit they’ll make
 3. ### Return to OPEN.
 
    Read the note and pick up from there.
+![An editor writes a note beside an open video editing timeline and a desk lamp](https://nopecube.com/testermester/media/editor.webp)
 
 Storyboard illustration
 
@@ -58,7 +60,7 @@ Loading the interactive cube…
 
 Enable JavaScript to try the slider.
 
-Slider positionOPEN
+Slider position OPEN
 
 Concept film
 
@@ -66,7 +68,7 @@ Concept film
 
 A workday ends and another begins in fifteen seconds. The film uses NOPECUBE’s recorded brand click.
 
-15-second concept animation[Open film in a new tab](https://nopecube.com/testermester/media/last-click.mp4)
+15-second concept animation [Open film in a new tab](https://nopecube.com/testermester/media/last-click.mp4)
 
 Development
 
@@ -74,9 +76,15 @@ Development
 
 The U-shaped rail and two resting positions make OPEN and NOPE legible at a glance. The physical prototype is in development.
 
+![The gold N sits at the right end of the track to spell OPEN](https://nopecube.com/testermester/media/rail-open.webp)
+
 OPEN Ready to begin
 
+![The gold N passes through the bottom of the U-shaped track](https://nopecube.com/testermester/media/rail-turn.webp)
+
 The turn The gold N follows the arc
+
+![The gold N sits at the left end of the track to spell NOPE](https://nopecube.com/testermester/media/rail-nope.webp)
 
 NOPE Work can wait
 
@@ -102,11 +110,11 @@ The NOPECUBE app saves a private next step and a return time. It works independe
 
 The nine-slide deck includes this film, the live OPEN–NOPE demo and the research behind the pause and return.
 
-- [The Last Click presentationPowerPoint](https://nopecube.com/press/NOPECUBE-The-Last-Click.pptx)
-- [The Last Click presentationPDF](https://nopecube.com/press/NOPECUBE-The-Last-Click.pdf)
-- [NOPECUBE product fact sheetPDF](https://nopecube.com/press/nopecube-product-fact-sheet.pdf)
-- [NOPECUBE press kitLogo and media](https://nopecube.com/press/)
-- [Research behind the pause and returnEvidence notes](https://nopecube.com/science/)
+- [The Last Click presentation PowerPoint](https://nopecube.com/press/NOPECUBE-The-Last-Click.pptx)
+- [The Last Click presentation PDF](https://nopecube.com/press/NOPECUBE-The-Last-Click.pdf)
+- [NOPECUBE product fact sheet PDF](https://nopecube.com/press/nopecube-product-fact-sheet.pdf)
+- [NOPECUBE press kit Logo and media](https://nopecube.com/press/)
+- [Research behind the pause and return Evidence notes](https://nopecube.com/science/)
 
 ## Let’s put it on one desk.
 

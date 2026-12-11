@@ -4,30 +4,6 @@ Published website copy captured **2026-12-11**. Product status and policy dates 
 
 ---
 
-OPEN
-
-## Pause invitation
-
-Until
-
-A pause you choose in this tab. The person who shared this link cannot see your choice.
-
-## Your choice is NOPE.
-
-Until
-
-This pause exists only in this tab. Reloading or closing the page ends it. Your device is not silenced.
-
-## You chose OPEN.
-
-Your pause has ended in this tab.
-
-[View app guide](https://nopecube.com/nopecube-app/)
-
-## This invitation is no longer active.
-
-[View app guide](https://nopecube.com/nopecube-app/)
-
 [The atelier](https://nopecube.com/)
 
 A small, physical cue · iPhone and Android
@@ -38,21 +14,29 @@ Pick a moment, set a return time, and move the cube’s N from OPEN to NOPE. The
 
 Pre-release access is limited to invited testers.
 
-- **OPEN**iPhoneChoose a focus interval and return time.
-- **NOPE**iPhoneSee your chosen return time and open again.
+- ![OPEN iPhone Choose a focus interval and return time.](https://nopecube.com/assets/screens/nopecube-cube-ios-open.webp)
+
+  **OPEN** iPhone Choose a focus interval and return time.
+- ![NOPE iPhone See your chosen return time and open again.](https://nopecube.com/assets/screens/nopecube-cube-ios-nope.webp)
+
+  **NOPE** iPhone See your chosen return time and open again.
 
 Pre-release screens · English interface
 
 ## Pause and return in four steps.
 
-1. OPENChoose what needs your attention: Focus, Short break, Finish work or Reply later.
-2. SETPick a return time. Add an optional next step or link for yourself; it stays private on your device.
-3. NOPEMove the N to NOPE when you choose. Your chosen interval is time set aside, not a measure of focus.
-4. RETURNCome back at your chosen time, or move back to OPEN sooner whenever you’re ready.
+1. OPEN Choose what needs your attention: Focus, Short break, Finish work or Reply later.
+2. SET Pick a return time. Add an optional next step or link for yourself; it stays private on your device.
+3. NOPE Move the N to NOPE when you choose. Your chosen interval is time set aside, not a measure of focus.
+4. RETURN Come back at your chosen time, or move back to OPEN sooner whenever you’re ready.
 
-**Android · OPEN**Set a focus interval, return time and optional next step.
+![The red N rests at OPEN above Focus duration choices and an optional next-step card.](https://nopecube.com/assets/screens/nopecube-cube-android-open.webp)
 
-**Android · NOPE**Review your return time and open again when ready.
+**Android · OPEN** Set a focus interval, return time and optional next step.
+
+![The red N rests at NOPE beside the chosen return time and Open again control.](https://nopecube.com/assets/screens/nopecube-cube-android-nope.webp)
+
+**Android · NOPE** Review your return time and open again when ready.
 
 ## NOPECUBE Plus
 
@@ -60,6 +44,7 @@ The free app includes all four scenarios and suggested durations. Plus adds cust
 
 - Choose a custom duration from 5 to 180 minutes for Focus or Short break.
 - Save up to eight scenarios to use again.
+![The Focus setup screen shows the gold N and an active Plus badge.](https://nopecube.com/assets/screens/nopecube-cube-ios-plus-gold.webp)
 
 Plus enabled · Custom durations and saved scenarios
 

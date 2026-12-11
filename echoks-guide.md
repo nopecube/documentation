@@ -4,7 +4,7 @@ Published website copy captured **2026-12-11**. Product status and policy dates 
 
 ---
 
-Editorial visualization
+![Editorial visualization: a translucent glass memory dome above an abstract midnight-blue map with one location point.](https://nopecube.com/assets/artwork/atelier-echoks-1200.webp)Editorial visualization
 
 [All work](https://nopecube.com/#work)
 
@@ -34,8 +34,12 @@ Mobile apps for iPhone and Android are in preparation. Store links will appear o
 
 Frames from the concept animation on echoks.com. Not device footage, and not a guarantee of access at any place.
 
-- Leave a memory: words, photos, sound.
-- Discover a place: your Echoes in cyan, new stories in pink.
+- ![Leave a memory: words, photos, sound.](https://nopecube.com/assets/screens/echoks-screen-create.webp)
+
+  Leave a memory: words, photos, sound.
+- ![Discover a place: your Echoes in cyan, new stories in pink.](https://nopecube.com/assets/screens/echoks-screen-discover.webp)
+
+  Discover a place: your Echoes in cyan, new stories in pink.
 
 ## What echOKs does and doesn’t do
 

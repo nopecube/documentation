@@ -18,7 +18,7 @@ On this page
 
 ## Write to us
 
-SUPPORT EMAIL[support@echoks.com ↗](mailto:support@echoks.com)
+SUPPORT EMAIL [support@echoks.com](mailto:support@echoks.com)
 
 Where possible, include your username, device, and a description of the issue. Do not send passwords, SMS codes, or private keys.
 

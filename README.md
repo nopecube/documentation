@@ -1,6 +1,6 @@
 # Nopecube documentation
 
-Product guides, privacy information, and support resources from **Nopecube LLC**, an independent creative technology atelier.
+Product guides, privacy information, and support resources from **Nopecube LLC**, an independent creative technology studio.
 
 **[Explore Nopecube](https://nopecube.com/)** · **[GitHub profile](https://github.com/nopecube)** · **[Contact](mailto:hello@nopecube.com)**
 
@@ -20,7 +20,7 @@ Guides preserve the published sources' distinction between released products, in
 
 ## Tinytools app guides
 
-Each guide includes usage instructions in English, Turkish, Simplified Chinese, Hindi, Spanish, Arabic, French, Bengali, and Brazilian Portuguese. These translations have not had native-speaker review.
+The index and general documentation are in English. Tinytools app guides also retain usage instructions in Turkish, Simplified Chinese, Hindi, Spanish, Arabic, French, Bengali, and Brazilian Portuguese. These translations have not had native-speaker review. Other supported languages are available through the original product websites.
 
 | App | Task |
 | :--- | :--- |
@@ -47,13 +47,3 @@ Website documents link to their current originals. The snapshot date is **Decemb
 Publication of a guide does not grant an open-source license for its product. Existing project licenses and third-party notices continue to apply. No new software license is introduced here.
 
 For documentation corrections, see [Contributing](CONTRIBUTING.md). For help with an app, use its product support link above.
-
----
-
-## Türkçe
-
-Nopecube ürünlerinin kullanım, gizlilik ve destek belgeleri burada yayımlanır. Üstteki tablodan ilgili ürüne ulaşabilirsin; Tinytools'un 13 uygulaması için Türkçe dahil dokuz dilde kullanım rehberi bulunur.
-
-Ana depolar ve ana belgeler **ufodia** hesabında kalır. Buradaki içerikler seçilmiş public kopyalardır. Belgelerin kaynak adresleri ve kopyalama tarihi korunur; taslak metinler taslak olarak işaretlenir. Public belge yayımlamak ürünün kaynak kodunu açmaz.
-
-Sorun bildirimlerinde parola, kişisel not, Wi-Fi şifresi veya başka özel içerik paylaşma. Ürün desteği için tablodaki bağlantıları kullanabilirsin.

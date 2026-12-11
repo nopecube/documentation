@@ -4,7 +4,8 @@ Published website copy captured **2026-12-11**. Product status and policy dates 
 
 ---
 
-Marketplace Profit Check · Business Subscription Control
+![Marketplace Profit Check: an orange parcel and brass scales representing profit after marketplace costs.](https://nopecube.com/assets/chrome-marketplace-scene.webp)
+![Business Subscription Control: a blue calendar dial and brass marker representing upcoming renewals.](https://nopecube.com/assets/chrome-subscriptions-scene.webp)Marketplace Profit Check · Business Subscription Control
 
 [All work](https://nopecube.com/#work)
 
@@ -22,7 +23,7 @@ TWO TOOLS · ONE BROWSER
 
 Use the [marketplace profit calculator](https://nopecube.com/projects/chrome-extensions/#marketplace-profit-check) to estimate net profit and margin for marketplace products. Use the [subscription renewal tracker](https://nopecube.com/projects/chrome-extensions/#business-subscription-control) to track business subscription costs and renewal dates.
 
-01
+![Marketplace Profit Check logo: an orange parcel with a teal upward margin arrow.](https://nopecube.com/assets/chrome-marketplace-profit.png)01
 
 Free in Chrome Web Store
 
@@ -36,7 +37,7 @@ It does not connect to a marketplace, bank, payment card or accounting system. C
 
 [Add to Chrome: Marketplace Profit Check (opens in a new tab)](https://chromewebstore.google.com/detail/marketplace-profit-check/daglicckjalejkohjflgdbehipaiaefp)
 
-02
+![Business Subscription Control logo: a cobalt renewal dial with a brass pointer.](https://nopecube.com/assets/chrome-business-subscriptions.png)02
 
 Free in Chrome Web Store
 

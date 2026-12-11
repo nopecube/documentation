@@ -4,7 +4,7 @@ Published website copy captured **2026-12-11**. Product status and policy dates 
 
 ---
 
-Editorial visualization
+![Editorial visualization: a fine gold thread traces a representative life road between two brass pins on an unlabelled folded paper map.](https://nopecube.com/assets/artwork/atelier-milemori-1200.webp)Editorial visualization
 
 [All work](https://nopecube.com/#work)
 

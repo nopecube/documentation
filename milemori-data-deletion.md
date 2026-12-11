@@ -10,7 +10,7 @@ How to remove your local data and understand which copies need separate attentio
 
 Last updated November 6, 2026
 
-## 1 · The fastest way: in the app
+## The fastest way: in the app
 
 On the web:
 
@@ -24,7 +24,7 @@ In the iPhone or Android app:
 
 You are responsible for keeping a backup. A backup file is not encrypted and does not include voice recordings.
 
-## 2 · What stays
+## What stays
 
 Use the in-app deletion controls to remove local data. Deleting it does not guarantee physical erasure from storage media or remove copies you exported or shared, operating-system backups, paired devices, provider records or earlier server records.
 
@@ -32,7 +32,7 @@ Voice recordings from other profiles and unfinished or older recordings may rema
 
 Your operating system may include app data in device backups. Widgets or paired watches may also hold copies; check their settings and delete those copies separately.
 
-## 3 · If you used the earlier MileMori
+## If you used the earlier MileMori
 
 Earlier versions offered accounts and server features. Removing data from this device does not delete any records that may remain on earlier servers, provider backups or infrastructure logs. Their status and deletion process must be verified.
 

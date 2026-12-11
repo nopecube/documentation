@@ -4,7 +4,7 @@ Published website copy captured **2026-12-11**. Product status and policy dates 
 
 ---
 
-Editorial visualization
+![Editorial visualization: two ivory dice showing five and two in a walnut tray lined with forest green felt.](https://nopecube.com/assets/artwork/atelier-diceso-1200.webp)Editorial visualization
 
 [All work](https://nopecube.com/#work)
 
@@ -37,10 +37,18 @@ Free on the App Store (iOS 16.4 or later) and Google Play.
 
 iPhone screenshots of the current release, in English.
 
-- Classic: chase the target, one roll at a time.
-- Play: solo modes, matches, stages and Party.
-- Am I Lucky Today? Everyone rolls the same daily target.
-- Fair Dice: one to three unbiased dice for any board game.
+- ![Classic: chase the target, one roll at a time.](https://nopecube.com/assets/screens/diceso-screen-classic.webp)
+
+  Classic: chase the target, one roll at a time.
+- ![Play: solo modes, matches, stages and Party.](https://nopecube.com/assets/screens/diceso-screen-play.webp)
+
+  Play: solo modes, matches, stages and Party.
+- ![Am I Lucky Today? Everyone rolls the same daily target.](https://nopecube.com/assets/screens/diceso-screen-lucky.webp)
+
+  Am I Lucky Today? Everyone rolls the same daily target.
+- ![Fair Dice: one to three unbiased dice for any board game.](https://nopecube.com/assets/screens/diceso-screen-fair.webp)
+
+  Fair Dice: one to three unbiased dice for any board game.
 
 ## What DICESO does and doesn’t do
 

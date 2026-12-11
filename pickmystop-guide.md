@@ -4,7 +4,7 @@ Published website copy captured **2026-12-11**. Product status and policy dates 
 
 ---
 
-Concept artwork · Not a live map or screenshot
+![Editorial concept artwork of an orange location marker over a sculpted cobalt map with a highlighted route. It is not a live map or app screenshot.](https://nopecube.com/assets/pickmystop-scene-v2.webp)Concept artwork · Not a live map or screenshot
 
 [All work](https://nopecube.com/#work)
 
